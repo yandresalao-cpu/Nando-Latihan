@@ -1,0 +1,22 @@
+Last login: Mon May 18 08:50:27 on ttys000
+mac@macs-MBP ~ % >....                                                          
+# =========================
+
+elif menu == "Tentang Aplikasi":
+    st.subheader("ℹ️ Tentang Aplikasi")
+
+    st.write(
+        """
+        Aplikasi ini dikembangkan untuk membantu penelitian berbasis komentar pengunjung,
+        khususnya pada obyek wisata pantai. Sistem membaca komentar pengunjung dan
+        mengklasifikasikannya ke dalam tiga kategori sentimen, yaitu positif, negatif,
+        dan netral.
+
+        Aplikasi ini cocok digunakan untuk:
+        - analisis komentar Google Maps;
+        - penelitian netnografi;
+        - evaluasi kepuasan pengunjung;
+        - studi persepsi wisatawan;
+        - analisis kualitas destinasi wisata pantai.
+        """
+    )
